@@ -1,38 +1,145 @@
-.App {
-  text-align: center;
+/* GENERAL */
+body {
+  padding-top: 100px;
+  background-color: #f8f9fa;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+
+
+section {
+  scroll-margin-top: 80px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+/* HEADINGS */
+.name_high_light {
+  color: #0059ff;
+}
+
+.Home_heading {
+  font-weight: 700;
+}
+
+/* CARD SECTIONS */
+.section-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* SKILLS */
+.skill_div {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* PROJECT / CERT CARD STYLE */
+.project_1 {
+  background: linear-gradient(135deg, #fff4c2, #fce38a);
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project_2 {
+  background: linear-gradient(135deg, #f7da57e3, #fce38a);
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project_2:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.project_1:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* SIDE HEADING */
+.side-heading {
+  position: sticky;
+  top: 100px;
+  font-weight: 700;
+}
+
+/* CONTACT */
+.contact-card {
+  max-width: 500px;
+  margin: auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FOOTER */
+.footer {
+  background: rgba(50, 50, 50, 0.664);
+  padding: 20px 0;
+  border-top: 1px solid #ddd;
+}
+
+.footer i {
+  font-size: 24px;
+  margin: 0 12px;
+  color: #333;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer i:hover {
+  transform: scale(1.2);
+  color: #0059ff;
+}
+
+/* Mobile Navbar Fix */
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    background-color: #ffffff;
+    padding: 12px 16px;
+    margin-top: 8px;
+    border-radius: 12px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .navbar-nav {
+    gap: 6px;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+    font-weight: 500;
   }
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.navbar-logo {
+  height: 100px;
+  width: auto;
 }
 
-.App-link {
-  color: #61dafb;
+/* Slightly smaller on mobile */
+@media (max-width: 576px) {
+  .navbar-logo {
+    height: 32px;
+  }
+}
+.navbar-logo {
+  border-radius: 50%;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.resume_button .btn {
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.resume_button .btn {
+  padding: 8px 22px;
+  border-radius: 25px;
+  font-weight: 500;
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
 }
